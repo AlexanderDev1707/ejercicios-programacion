@@ -1,0 +1,21 @@
+<!-- Paso 1 - Crear la pagina donde el usuario pueda ingresar su animal favorito -->
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Ejercicio 1 - Inicio</title>
+    <!-- Estilos -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/water.css@2/out/water.css"
+    />
+  </head>
+  <body>
+    <h1>¿Cuál es tu animal favorito?</h1>
+    <form action="/procesar" method="POST">
+      <input type="text" name="animal" placeholder="Escribe aqui..." required />
+      <button>Enviar</button>
+    </form>
+  </body>
+</html>
